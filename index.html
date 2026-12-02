@@ -1363,7 +1363,7 @@
         const clientId = window.__GOOGLE_CLIENT_ID || '346028058051-elmqlvgkhjo94jt4a0hsb7res3dlcnm0.apps.googleusercontent.com';
         googleTokenClient = google.accounts.oauth2.initTokenClient({
           client_id: clientId,
-          scope: 'https://www.googleapis.com/auth/drive.readonly https://www.googleapis.com/auth/userinfo.email',
+          scope: 'https://www.googleapis.com/auth/drive https://www.googleapis.com/auth/userinfo.email',
           callback: handleTokenResponse
         });
         renderSignInButton(signInContainer);
