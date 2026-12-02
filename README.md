@@ -66,18 +66,13 @@ A secure, privacy-first web application that migrates Evernote notes to Google D
 
 #### Option B: Local Development
 
-```bash
-# 1. Edit config.js with your credentials
-nano config.js
-# Set: window.__APP_PASSWORD = 'your-password'
-#      window.__GOOGLE_CLIENT_ID = 'your-client-id'
+**Double-click to run (macOS):**
 
-# 2. Install and run
-npm install
-npm run dev
+1. Double-click `start_command.command`. It creates `.env` from `.env.example` on first run, starts the server on port 5173, and opens the app in your browser.
+2. Edit `.env` to change `APP_PASSWORD` or `GOOGLE_CLIENT_ID`, then run `start_command.command` again.
+3. Double-click `stop_command.command` to stop the server.
 
-# 3. Open http://localhost:5173
-```
+Requires Node.js (https://nodejs.org). No `npm install` is needed. Port 5173 must stay the same because it matches the redirect URI registered for Google OAuth.
 
 ### 3. Use the Application
 
